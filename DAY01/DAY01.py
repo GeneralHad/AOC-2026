@@ -16,3 +16,4 @@ erg = int(most[0][0]) * int(most[1][0]) * int(most[2][0])
 erg2 = int(least[0][0]) * int(least[1][0]) * int(least[2][0])
 print(erg)
 print(erg2)
+
