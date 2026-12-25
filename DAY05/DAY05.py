@@ -49,5 +49,5 @@ while(True):
     else:
         setlen = len(seen)
 
-print(sum(seen))
+print(seen)
 print(sum(seen))
